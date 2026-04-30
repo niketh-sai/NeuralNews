@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Logs
+logs/
+
+# Database
+*.db
+
+# Data (large / generated)
+data/raw/
+data/processed/
+
+# Models (large)
+models/
+
+# Env / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
