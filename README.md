@@ -41,29 +41,6 @@ The system follows a modular pipeline:
 
 ---
 
-## Project Structure
-NeuralNews/
-│
-├── app/ # Streamlit UI
-│ ├── main.py
-│ └── pages/
-│ ├── dashboard.py
-│ └── history.py
-│
-├── utils/ # Core logic
-│ ├── scraping/
-│ ├── nlp/
-│ └── storage/
-│
-├── db/ # Database connection and schema
-├── config/ # Configuration settings
-├── scripts/ # Utility scripts
-├── tests/ # Testing pipeline
-│
-├── requirements.txt
-└── README.md
-
----
 
 ## Installation
 
